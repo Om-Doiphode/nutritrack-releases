@@ -6,6 +6,14 @@ only its releases: the installable APKs and the signed `update.json` the app che
 **[⬇ Download the latest version](https://github.com/Om-Doiphode/nutritrack-releases/releases/latest)**: open the
 release and tap `nutritrack-N.apk`.
 
+## Screenshots
+
+| Today | Add food | Progress |
+|:---:|:---:|:---:|
+| <img src="screenshots/today.png" width="250" alt="Today: calories left with target, exercise and eaten, macros and meals"> | <img src="screenshots/add-food.png" width="250" alt="Add food: search and shortcuts for photo, describe, create food and recipes"> | <img src="screenshots/progress.png" width="250" alt="Progress: current weight, goal progress, trend and BMI"> |
+| <img src="screenshots/today-more.png" width="250" alt="Today: meals, water, activity and weight"> | <img src="screenshots/coach.png" width="250" alt="AI coach with ready-made questions"> | <img src="screenshots/progress-more.png" width="250" alt="Progress: calorie averages, maintenance and weight log"> |
+| Meals, water, activity, weight | AI coach | Calories, maintenance, weight log |
+
 ## What it does
 - **Log food fast**: search a built-in Indian food database, snap a photo of a plate, a pack or a nutrition label,
   or just describe a meal by typing or speaking. AI estimates are checked against the database.
